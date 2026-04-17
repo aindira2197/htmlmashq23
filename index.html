@@ -1,0 +1,54 @@
+<div class="robotics-monitor" style="max-width: 1100px; margin: 40px auto; background: #1a1a1a; color: #00ffcc; font-family: 'Share Tech Mono', monospace; padding: 40px; border: 2px solid #333; border-radius: 10px; box-shadow: inset 0 0 20px #000;">
+    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #333; padding-bottom: 20px; margin-bottom: 30px;">
+        <div>
+            <h2 style="margin: 0; font-size: 24px;">WAREHOUSE AUTO-BOT v3.1</h2>
+            <p style="margin: 5px 0 0 0; color: #666; font-size: 12px;">SYSTEM STATUS: ALL NODES OPERATIONAL</p>
+        </div>
+        <div style="text-align: right; color: #ff3366;">
+            <div style="font-size: 10px;">EMERGENCY STOP</div>
+            <div style="width: 50px; height: 20px; background: #ff3366; border-radius: 10px; margin-left: auto; margin-top: 5px; cursor: pointer;"></div>
+        </div>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 30px;">
+        <div style="background: #0d0d0d; border-radius: 8px; padding: 25px; border: 1px solid #262626;">
+            <h3 style="color: #fff; font-size: 16px; margin-top: 0;">Active AGV Units (Automated Guided Vehicles)</h3>
+            <table style="width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 13px;">
+                <tr style="color: #666; text-align: left; border-bottom: 1px solid #262626;">
+                    <th style="padding: 10px;">UNIT ID</th>
+                    <th style="padding: 10px;">BATTERY</th>
+                    <th style="padding: 10px;">LOAD</th>
+                    <th style="padding: 10px;">LOCATION</th>
+                    <th style="padding: 10px;">TASK</th>
+                </tr>
+                <tr style="border-bottom: 1px solid #1a1a1a;">
+                    <td style="padding: 15px; color: #fff;">#BOT-09</td>
+                    <td style="padding: 15px; color: #00ff00;">92%</td>
+                    <td style="padding: 15px;">140kg</td>
+                    <td style="padding: 15px;">ZONE_A_4</td>
+                    <td style="padding: 15px; color: #00ccff;">PICKING</td>
+                </tr>
+                <tr style="border-bottom: 1px solid #1a1a1a;">
+                    <td style="padding: 15px; color: #fff;">#BOT-14</td>
+                    <td style="padding: 15px; color: #ffcc00;">14%</td>
+                    <td style="padding: 15px;">0kg</td>
+                    <td style="padding: 15px;">DOCK_02</td>
+                    <td style="padding: 15px; color: #ff3366;">CHARGING</td>
+                </tr>
+            </table>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 20px;">
+            <div style="background: #0d0d0d; padding: 20px; border-radius: 8px; border: 1px solid #262626;">
+                <h4 style="margin: 0; font-size: 12px; color: #666;">GRID POWER USAGE</h4>
+                <div style="font-size: 28px; margin: 10px 0;">14.8 kW</div>
+                <div style="height: 2px; background: #333;"><div style="width: 60%; background: #00ffcc; height: 100%;"></div></div>
+            </div>
+            <div style="background: #0d0d0d; padding: 20px; border-radius: 8px; border: 1px solid #262626;">
+                <h4 style="margin: 0; font-size: 12px; color: #666;">TEMPERATURE AVG</h4>
+                <div style="font-size: 28px; margin: 10px 0;">18.5°C</div>
+                <span style="font-size: 10px; color: #00ff00;">NOMINAL RANGE</span>
+            </div>
+        </div>
+    </div>
+</div>
